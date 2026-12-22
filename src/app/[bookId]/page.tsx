@@ -8,7 +8,7 @@ const BookDetailsPage = async ({ params }: { params: Promise<{ bookId: string }>
 
     const { bookId } = await params;
 
-    const res = await fetch('http://localhost:3000/booksData.json');
+    const res = await fetch(`${process.env.NEXT_PUBLIC_SERVER_BASE_URL}/booksData.json`);
     const books: Book[] = await res.json();
 
     const book:Book = books.find(book => book.bookId === parseInt(bookId))!;

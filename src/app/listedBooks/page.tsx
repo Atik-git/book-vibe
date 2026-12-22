@@ -20,7 +20,7 @@ const ListedBooks = () => {
 
     const [activeTab, setActiveTab] = useState<number>(1);
 
-    // sorted bood state 
+    // sorted book state 
 
     const [sortState, setSortState] = useState('rating');
 
@@ -61,7 +61,7 @@ const ListedBooks = () => {
 
                 {/* sort by button */}
                 <div className='mt-5 mb-5 flex justify-center items-center'>
-                    <SortByDropDown readBooks={readBooks} wishlist={wishlist} sortState={sortState} setSortState={setSortState}></SortByDropDown>
+                    <SortByDropDown setSortState={setSortState}></SortByDropDown>
                 </div>
 
                 {/* tabs to swicth readbooks and wishlist books and placeholder for listed items */}

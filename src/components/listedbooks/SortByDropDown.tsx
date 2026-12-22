@@ -1,10 +1,9 @@
 "use client";
-import { Book } from "@/types/Books.type";
 import { ChevronDown } from "lucide-react";
 import { Dispatch, SetStateAction, useState } from "react";
 
 
-export default function SortByDropDown({readBooks, wishlist, sortState, setSortState}: {readBooks: Book[]; wishlist:Book[]; sortState: string; setSortState: Dispatch<SetStateAction<string>>}) {
+export default function SortByDropDown({setSortState}: {setSortState: Dispatch<SetStateAction<string>>}) {
 
     const [isDropDownOpen, setIsDropDownOpen] = useState<boolean>(false);
     
